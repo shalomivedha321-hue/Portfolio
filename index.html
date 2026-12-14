@@ -1,0 +1,140 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <nav class="navbar">
+        <h2 class="logo">My Portfolio<span>.</span></h2>
+
+        <ul id="navLinks">
+            <li><a href="#home">Home</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#skills">Skills</a></li>
+            <li><a href="#projects">Projects</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+
+        <button class="menu-btn" id="menuBtn">☰</button>
+    </nav>
+</header>
+
+<section id="home" class="home">
+    <div class="home-content">
+        <p class="welcome">WELCOME TO MY PORTFOLIO</p>
+        <h1>Hello, I'm <span>VEDHASHINI</span></h1>
+        <h2>I'm an WEB DEVELOPER</h2>
+        <p>
+            I am passionate about technology, web development
+            and learning new skills. I love creating creative
+            and user-friendly websites.
+        </p>
+
+        <a href="#projects" class="btn">View My Work</a>
+        <a href="#contact" class="btn second">Contact Me</a>
+    </div>
+
+   
+</section>
+
+<section id="about" class="section">
+    <h2 class="heading">About <span>Me</span></h2>
+
+    <div class="about-content">
+        <p>
+            Hello! I am an IT fresher interested in software
+            development and web technologies. I enjoy learning
+            programming languages and developing creative projects.
+            My goal is to improve my technical knowledge and
+            build useful applications.
+        </p>
+    </div>
+</section>
+
+<section id="skills" class="section skills">
+    <h2 class="heading">My <span>Skills</span></h2>
+
+    <div class="skill-container">
+        <div class="skill-card">
+            <h3>HTML</h3>
+            <p>Web page structure</p>
+        </div>
+
+        <div class="skill-card">
+            <h3>CSS</h3>
+            <p>Web page styling</p>
+        </div>
+
+        <div class="skill-card">
+            <h3>JavaScript</h3>
+            <p>Web functionality</p>
+        </div>
+
+        <div class="skill-card">
+            <h3>Python</h3>
+            <p>Programming</p>
+        </div>
+
+        <div class="skill-card">
+            <h3>SQL</h3>
+            <p>Database management</p>
+        </div>
+
+        <div class="skill-card">
+            <h3>MySQL</h3>
+            <p>Database</p>
+        </div>
+    </div>
+</section>
+
+<section id="projects" class="section projects">
+    <h2 class="heading">My <span>Projects</span></h2>
+
+    <div class="project-container">
+        <div class="project-card">
+            <h3>Salon Management System</h3>
+            <p>
+                A web-based salon project designed to display
+                salon services and support appointment-related
+                interactions.
+            </p>
+            <span>HTML | CSS | JavaScript</span>
+        </div>
+
+        <div class="project-card">
+            <h3>Real-Time Chat Application</h3>
+            <p>
+                A real-time messaging application that allows
+                multiple users to exchange messages instantly.
+            </p>
+            <span>HTML | CSS | JavaScript | Node.js | Socket.IO</span>
+        </div>
+    </div>
+</section>
+
+<section id="contact" class="section contact">
+    <h2 class="heading">Contact <span>Me</span></h2>
+
+    <form id="contactForm">
+        <input type="text" id="name" placeholder="Your Name" required>
+        <input type="email" id="email" placeholder="Your Email" required>
+        <textarea id="message" placeholder="Your Message" required></textarea>
+        <button type="submit" class="btn">Send Message</button>
+    </form>
+
+    <p id="formMessage"></p>
+</section>
+
+<footer>
+    <p>© 2026 Your Name | All Rights Reserved</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,285 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #10101b;
+    color: white;
+}
+
+header {
+    background: #181827;
+    padding: 20px 8%;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    color: white;
+}
+
+.logo span,
+.heading span {
+    color: #a78bfa;
+}
+
+.navbar ul {
+    display: flex;
+    list-style: none;
+    gap: 25px;
+}
+
+.navbar a {
+    color: white;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+.navbar a:hover {
+    color: #a78bfa;
+}
+
+.menu-btn {
+    display: none;
+    background: none;
+    color: white;
+    border: none;
+    font-size: 25px;
+}
+
+.home {
+    min-height: 90vh;
+    padding: 80px 10%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 40px;
+}
+
+.home-content {
+    max-width: 600px;
+}
+
+.welcome {
+    color: #a78bfa;
+    letter-spacing: 3px;
+    margin-bottom: 20px;
+}
+
+.home h1 {
+    font-size: 45px;
+    margin-bottom: 15px;
+}
+
+.home h1 span {
+    color: #a78bfa;
+}
+
+.home h2 {
+    margin-bottom: 20px;
+}
+
+.home-content p {
+    color: #c1c1ce;
+    line-height: 1.8;
+    margin-bottom: 25px;
+}
+
+.btn {
+    display: inline-block;
+    padding: 12px 22px;
+    background: #a78bfa;
+    color: #10101b;
+    text-decoration: none;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    margin: 5px;
+    font-weight: bold;
+}
+
+.btn:hover {
+    background: #8b70e5;
+}
+
+.second {
+    background: transparent;
+    border: 1px solid #a78bfa;
+    color: white;
+}
+
+.profile-circle {
+    width: 260px;
+    height: 260px;
+    border-radius: 50%;
+    background: linear-gradient(135deg, #a78bfa, #5141a8);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 65px;
+    font-weight: bold;
+    box-shadow: 0 0 40px #a78bfa55;
+}
+
+.section {
+    padding: 80px 10%;
+    text-align: center;
+}
+
+.heading {
+    font-size: 35px;
+    margin-bottom: 40px;
+}
+
+.about-content {
+    max-width: 750px;
+    margin: auto;
+    color: #c1c1ce;
+    line-height: 2;
+}
+
+.skills,
+.projects {
+    background: #181827;
+}
+
+.skill-container,
+.project-container {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+}
+
+.skill-card,
+.project-card {
+    background: #232337;
+    padding: 30px 20px;
+    border-radius: 12px;
+    border: 1px solid #34344d;
+    transition: 0.3s;
+}
+
+.skill-card:hover,
+.project-card:hover {
+    transform: translateY(-8px);
+    border-color: #a78bfa;
+}
+
+.skill-card h3,
+.project-card h3 {
+    color: #a78bfa;
+    margin-bottom: 15px;
+}
+
+.skill-card p,
+.project-card p {
+    color: #c1c1ce;
+    line-height: 1.7;
+}
+
+.project-card span {
+    display: block;
+    margin-top: 18px;
+    color: #a78bfa;
+    font-size: 12px;
+}
+
+.contact form {
+    max-width: 550px;
+    margin: auto;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.contact input,
+.contact textarea {
+    padding: 15px;
+    border: 1px solid #34344d;
+    border-radius: 7px;
+    background: #232337;
+    color: white;
+    font-size: 15px;
+    outline: none;
+}
+
+.contact textarea {
+    resize: vertical;
+    min-height: 130px;
+}
+
+.contact input:focus,
+.contact textarea:focus {
+    border-color: #a78bfa;
+}
+
+.contact form button {
+    align-self: center;
+}
+
+#formMessage {
+    color: #a78bfa;
+    margin-top: 20px;
+}
+
+footer {
+    text-align: center;
+    background: #181827;
+    padding: 25px;
+    color: #aaa;
+}
+
+@media(max-width: 768px) {
+    .menu-btn {
+        display: block;
+    }
+
+    .navbar ul {
+        display: none;
+        position: absolute;
+        top: 65px;
+        left: 0;
+        width: 100%;
+        background: #181827;
+        flex-direction: column;
+        text-align: center;
+        padding: 25px;
+    }
+
+    .navbar ul.show {
+        display: flex;
+    }
+
+    .home {
+        flex-direction: column-reverse;
+        text-align: center;
+        padding-top: 60px;
+    }
+
+    .home h1 {
+        font-size: 34px;
+    }
+
+    .profile-circle {
+        width: 190px;
+        height: 190px;
+        font-size: 45px;
+    }
+
+    .skill-container,
+    .project-container {
+        grid-template-columns: 1fr;
+    }
+}
